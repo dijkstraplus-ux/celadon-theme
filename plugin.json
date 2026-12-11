@@ -1,0 +1,28 @@
+{
+  "name": "celadon-theme",
+  "version": "0.1.0",
+  "description": "Song-dynasty celadon inspired light and dark color themes (Celadon Day & Celadon Night).",
+  "author": {
+    "name": "fulin",
+    "url": "https://github.com/dijkstraplus-ux"
+  },
+  "license": "MIT",
+  "homepage": "https://github.com/dijkstraplus-ux/celadon-theme",
+  "repository": "https://github.com/dijkstraplus-ux/celadon-theme",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Celadon Theme",
+      "displayNameZh": "青瓷主题",
+      "descriptionZh": "受宋代青瓷启发的浅色与深色双主题（青瓷 · 晴 / 青瓷 · 窑夜），高对比度、温润耐看，零权限纯外观。",
+      "icon": "pro.mira/icon.png",
+      "cover": "pro.mira/cover.png",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/celadon-day.json",
+          "pro.mira/themes/celadon-night.json"
+        ]
+      }
+    }
+  }
+}

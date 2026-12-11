@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "label": "青瓷 · 窑夜",
+  "family": "dark",
+  "colors": {
+    "bg": "#111a18",
+    "chrome": "#0c1312",
+    "fg": "#e3ede9",
+    "accent": "#66c2ae"
+  },
+  "tokens": {
+    "--th-sidebar": "#0d1514",
+    "--surface-2": "#182421",
+    "--surface-3": "#202f2c",
+    "--surface-elev": "#233330",
+    "--edge-subtle": "rgba(227, 237, 233, 0.08)",
+    "--edge-default": "rgba(227, 237, 233, 0.14)",
+    "--edge-strong": "rgba(227, 237, 233, 0.24)",
+    "--th-selected-bg": "rgba(102, 194, 174, 0.16)",
+    "--syn-keyword": "#74d4bf",
+    "--syn-string": "#9fd18b",
+    "--syn-number": "#e6b07c",
+    "--syn-comment": "#7d968e",
+    "--syn-func": "#7eb8e6",
+    "--syn-type": "#c4a3e8",
+    "--syn-meta": "#d9c282"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "version": 1,
+  "label": "青瓷 · 晴",
+  "family": "light",
+  "colors": {
+    "bg": "#f6f8f5",
+    "chrome": "#eaf0eb",
+    "fg": "#1a2824",
+    "accent": "#226b5e"
+  },
+  "tokens": {
+    "--th-sidebar": "#e6ede7",
+    "--surface-2": "#ffffff",
+    "--surface-3": "#eef3ee",
+    "--surface-elev": "#ffffff",
+    "--edge-subtle": "rgba(26, 40, 36, 0.08)",
+    "--edge-default": "rgba(26, 40, 36, 0.14)",
+    "--edge-strong": "rgba(26, 40, 36, 0.24)",
+    "--th-selected-bg": "rgba(34, 107, 94, 0.12)",
+    "--syn-keyword": "#1f6a5d",
+    "--syn-string": "#2f6f3e",
+    "--syn-number": "#9c5221",
+    "--syn-comment": "#61736d",
+    "--syn-func": "#24578a",
+    "--syn-type": "#6d488f",
+    "--syn-meta": "#7d6033"
+  }
+}
